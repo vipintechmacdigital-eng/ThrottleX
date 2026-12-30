@@ -143,16 +143,33 @@ Future<List<dynamic>> getProducts() async {
               url
               altText
             }
+            images(first: 10) {
+              nodes {
+                url
+                altText
+              }
+            }
             priceRange {
               minVariantPrice {
                 amount
                 currencyCode
               }
             }
-            variants(first: 1) {
+            options {
+              name
+              optionValues {
+                name
+              }
+            }
+            variants(first: 50) {
               nodes {
                 id
                 title
+                availableForSale
+                selectedOptions {
+                  name
+                  value
+                }
                 price {
                   amount
                   currencyCode
