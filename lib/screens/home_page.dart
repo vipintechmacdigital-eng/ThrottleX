@@ -314,7 +314,7 @@ class _HomePageState extends State<HomePage> {
     'products': colProducts,
     });
     }
-    }
+    }   
     }
 
     if (!mounted) return;
